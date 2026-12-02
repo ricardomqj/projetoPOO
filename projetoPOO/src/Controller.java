@@ -55,7 +55,7 @@ public class Controller {
 
             System.out.println("O que deseja fazer?");
             System.out.println(" 1. Criar um utlizador");
-            System.out.println(" 2. Efetuar login com utlizador");
+            System.out.println(" 2. Efetuar login com utilizador");
             System.out.println(" 3. Criar uma transportadora");
             System.out.println(" 4. Efetuar login com transportadora");
             System.out.println(" 5. Funções gerais");
