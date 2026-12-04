@@ -78,7 +78,7 @@ public abstract class Artigo {
         return this.codBarras.equals(art.getCodBarras()) && this.stock==art.getStock() &&
                 this.dataLancamento.equals(art.getDataLancamento()) &&
                 this.transportadora.equals(art.getNomeTransportadora()) &&
-                this.precoBase == art.getPrecoBase() && this.marca.equals(art.getDescricao()) && this.nome.equals(art.getNome()) &&
+                this.precoBase == art.getPrecoBase() && this.marca.equals(art.getMarca()) && this.nome.equals(art.getNome()) &&
                 this.descricao.equals(art.getDescricao());
     }
 
